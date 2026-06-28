@@ -17,7 +17,7 @@
 ```diff
 + SYSTEM.............. RIDOY-BAIDYA INTERFACE
 # CORE ROLE........... FULL-STACK DEVELOPER & AI ENTHUSIAST
-! STATUS.............. UNDERGRADUATE @ SUST (CSE) · CGPA: 3.31/4.00
+! STATUS.............. UNDERGRADUATE @ SUST (CSE) · CGPA: 3.26/4.00
 + HACKATHON.......... FRICTION 2026 CHAMPION · 50K BDT PRIZE
 @@ CURRENT TASK..... ADVANCED DSA / BACKEND SYSTEM DESIGN @@
 ```
@@ -32,7 +32,7 @@
 
 > **Computer Science & Engineering Undergraduate** at **Shahjalal University of Science and Technology (SUST)**
 >
-> **Passionate about:** Software Engineering · Full-Stack Development · DevOps & Cloud · Artificial Intelligence & Machine Learning
+> **Passionate about:** Software Engineering · Full-Stack Development  · Artificial Intelligence & Machine Learning
 >
 > Hackathon Champion and technology enthusiast with a strong interest in **problem solving, scalable systems, and clean architecture**. I build production-grade software — from Web3 fraud-prevention platforms to AI-powered nutritional ecosystems and personal finance SaaS products.
 
@@ -75,11 +75,6 @@
 - **Bangla Go** *(Geo / Interactive Maps)*
   - Renders **500+ cultural points of interest** at a solid **60fps** using Mapbox GL JS marker clustering.
   - Stack: `React` · `Node.js` · `Mapbox GL JS` · `Tailwind CSS`
-
-- **Code Craft Kids** *(EdTech / Visual Programming)*
-  - Blockly-powered visual coding IDE tested with **200+ students** at **90% course completion rate**.
-  - Stack: `React` · `Node.js` · `Blockly` · `Tailwind CSS`
-
 ---
 
 ##### **3. Algorithmic Mastery & Telemetry**
@@ -96,7 +91,7 @@ Currently holding **595+ verified algorithmic solutions** across competitive pro
 
 ##### **4. Certifications**
 
-- 📜 **Intermediate Machine Learning** — *Kaggle Learn* (May 2026)
+- **Intermediate Machine Learning** — *Kaggle Learn* (May 2026)
   - Covers: Missing values, Categorical encoding, Pipelines, Cross-validation, XGBoost, Data leakage prevention.
   - [View Certificate](https://www.kaggle.com/learn/certification/ridoybaidya/intermediate-machine-learning)
 
@@ -152,7 +147,7 @@ Currently holding **595+ verified algorithmic solutions** across competitive pro
 </div>
 
 <details>
-  <summary><b>⚙️ VIEW CONSOLE LOGS & SECRETS</b></summary>
+  <summary><b> VIEW CONSOLE LOGS & SECRETS</b></summary>
   <br>
   <code>[SYSTEM INFO] Bootstrapping developer profile... OK</code><br>
   <code>[SYSTEM INFO] Initializing 'sketch-coral' protocol... OK</code><br>
@@ -174,7 +169,6 @@ Currently holding **595+ verified algorithmic solutions** across competitive pro
 
 > **SYSTEM STATUS:** ONLINE
 > **CORE:** ACTIVE
-> **HACKATHON RANK:** 🏆 CHAMPION
 > **CURRENT MODE:** LEARN • BUILD • SCALE • WIN
 
 ---
