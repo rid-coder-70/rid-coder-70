@@ -1,208 +1,110 @@
-## **Ridoy Baidya**
-
-### **"Turning ideas into software and challenges into opportunities."**
+<h1 align="center">Ridoy Baidya</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&pause=900&duration=2200&color=E76F51&center=true&vCenter=true&width=1000&lines=WELCOME+TO+RIDOY-BAIDYA+MAIN+INTERFACE;FULL-STACK+DEVELOPER+%26+AI+ENTHUSIAST;HACKATHON+CHAMPION+%7C+SUST+CSE+UNDERGRADUATE;BUILDING+SCALABLE+%26+IMPACTFUL+SOLUTIONS" />
+  <b>Full-Stack Developer &nbsp;·&nbsp; AI Enthusiast &nbsp;</b><br>
+  <i>Turning ideas into software and challenges into opportunities.</i>
 </p>
 
-#### **SYSTEM STATUS**
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Earth.gif" width="140" />
-
-<table><tr><td>
-
-```diff
-+ SYSTEM.............. RIDOY-BAIDYA INTERFACE
-# CORE ROLE........... FULL-STACK DEVELOPER & AI ENTHUSIAST
-! STATUS.............. UNDERGRADUATE @ SUST (CSE) · CGPA: 3.26/4.00
-+ HACKATHON.......... FRICTION 2026 CHAMPION · 50K BDT PRIZE
-@@ CURRENT TASK..... ADVANCED DSA / BACKEND SYSTEM DESIGN @@
-```
-
-</td></tr></table>
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ridoy-baidya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ridoybaidya2@gmail.com"><img src="https://img.shields.io/badge/Email-E76F51?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.kaggle.com/ridoybaidya"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://codeforces.com/profile/RidC0der"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="https://leetcode.com/u/RidC0der/"><img src="https://img.shields.io/badge/LeetCode-FBBF24?style=flat-square&logo=leetcode&logoColor=1A1924" alt="LeetCode"></a>
+</p>
 
 ---
 
-#### **ABOUT ME**
+## About
 
-> **Computer Science & Engineering Undergraduate** at **Shahjalal University of Science and Technology (SUST)**
->
-> **Passionate about:** Software Engineering · Full-Stack Development · Artificial Intelligence & Machine Learning
->
-> Hackathon Champion and technology enthusiast with a strong interest in **problem solving, scalable systems, and clean architecture**. I build production-grade software — from Web3 fraud-prevention platforms to AI-powered nutritional ecosystems and personal finance SaaS products.
+Computer Science & Engineering undergraduate at **Shahjalal University of Science and Technology (SUST)** · 
 
----
+**CGPA** : **3.38 / 4.00 (Upto 5th Semester)**.
 
-#### **COMPREHENSIVE PORTFOLIO ANALYSIS & TELEMETRY**
+I build software that works — and I care about why it works.I’m a Computer Science and Engineering (CSE) student with hands-on experience building full-stack web applications, REST APIs, and data-driven tools. I’m passionate about writing clean, maintainable code and understanding how real-world systems scale in production. What I’ve built: **I’ve developed multiple full-stack projects, ranging from interactive web platforms to backend-heavy API systems and data-driven applications, with a strong focus on usability, performance, and scalability**. 
+I’m currently seeking software engineering internships or entry level opportunities where I can contribute from day one and grow alongside a strong engineering team.
 
-##### **1. Hackathon Victories**
-
-| Event | Date | Result | Achievement |
-|-------|------|--------|-------------|
-| 🏆 **Friction Hackathon 2026** — Noverse Inc. | Apr 2026 | **Champion (1st Place)** | **50K BDT Prize** — Team *SUST SONGLAP* |
-| 🎯 **DevOps Hackathon** — BUET | Jan 2026 | **Top 20 Finalist** | Microservices + Kubernetes infra |
-| 🎯 **DevOps Hackathon** — CUET | Dec 2025 | **Top 50 Finalist** | CI/CD pipeline automation |
+**Current focus:** Advanced DSA · Backend system design
 
 ---
 
-##### **2. Production Projects & Engineering Metrics**
+## Featured Projects
 
-- 🏆 **Bangla Coin** *(Friction Hackathon Champion — Web3 / Solidity)*
-  - Friction-First blockchain platform to combat scam transactions with an intelligent **Risk Engine** applying dynamic withdrawal delays.
-  - Optimised Solidity code & consensus batching on **Polygon Edge**, cutting validator gas costs by **65%** and scam transactions by **40%**.
-  - Stack: `React` · `Node.js` · `Hardhat` · `Solidity` · `Polygon Edge`
-
-- **SpendGuard** *(Production SaaS — Personal Finance)*
-  - Intelligent subscription detection engine with **95%+ accuracy** and automated weekly/monthly email reporting.
-  - Slashed CSV bulk import time from **15s → 2s** for 1,000+ transactions via chunked batch inserts and PostgreSQL transaction locks.
-  - Stack: `Next.js` · `Node.js` · `PostgreSQL` · `TypeScript` · `Express` · `Recharts` · `JWT`
-
-- **DesiDiet AI** *(GraphRAG Nutrition Ecosystem)*
-  - Localized knowledge-graph meal advisor linking **370+ Bangladeshi foods** inside a **Neo4j Graph Database**.
-  - Real-time conversational streaming via **FastAPI Server-Sent Events (SSE)**.
-  - Stack: `React` · `TypeScript` · `FastAPI` · `Python` · `Neo4j` · `Prisma` · `GraphRAG`
-
-- **Healthbed AI** *(ML Healthcare)*
-  - Quantized **TensorFlow** models cutting ML inference latency from **1.2s → 150ms** (8× speedup).
-  - Stack: `Python` · `TensorFlow` · `React` · `FastAPI`
-
-- **Bangla Go** *(Geo / Interactive Maps)*
-  - Renders **500+ cultural points of interest** at a solid **60fps** using Mapbox GL JS marker clustering.
-  - Stack: `React` · `Node.js` · `Mapbox GL JS` · `Tailwind CSS`
+| Project | Overview | Impact | Stack |
+|---|---|---|---|
+| **Bangla Coin**<br><sub>Friction Hackathon Champion</sub> | Friction-first blockchain platform that fights scam transactions with a **Risk Engine** applying dynamic withdrawal delays. | Cut validator gas costs by **65%** and scam transactions by **40%** on Polygon Edge. | `React` `Node.js` `Hardhat` `Solidity` `Polygon Edge` |
+| **SpendGuard**<br><sub>Personal finance SaaS</sub> | Subscription detection engine with automated weekly and monthly email reporting. | **95%+** detection accuracy. CSV import of 1,000+ transactions cut from **15s to 2s**. | `Next.js` `Node.js` `PostgreSQL` `TypeScript` `Express` `Recharts` `JWT` |
+| **DesiDiet AI**<br><sub>GraphRAG nutrition advisor</sub> | Localized knowledge-graph meal advisor linking **370+ Bangladeshi foods** in a Neo4j graph database, with real-time streaming chat via FastAPI SSE. | Context-aware, culturally relevant meal recommendations. | `React` `TypeScript` `FastAPI` `Python` `Neo4j` `Prisma` |
+| **Healthbed AI**<br><sub>ML healthcare</sub> | Healthcare ML application serving quantized TensorFlow models. | Inference latency reduced from **1.2s to 150ms** (8× faster). | `Python` `TensorFlow` `React` `FastAPI` |
+| **Bangla Go**<br><sub>Interactive maps</sub> | Interactive map of **500+ cultural points of interest** using Mapbox GL JS marker clustering. | Smooth **60fps** rendering at full dataset size. | `React` `Node.js` `Mapbox GL JS` `Tailwind CSS` |
 
 ---
 
-##### **3. Algorithmic Mastery & Telemetry**
+## Achievements
 
-Currently holding **595+ verified algorithmic solutions** across competitive programming ecosystems:
+| Event | Date | Result |
+|---|---|---|
+| **Friction Hackathon 2026**, Noverse Inc. | Apr 2026 | **Champion (1st Place)** · 50K BDT prize · Team *SUST SONGLAP* |
+| **Innovation World Cup 2026**, International Round (Indonesia) | 2026 | **Finalist** · Selected to represent Bangladesh with **AgriNova** · Team *NOVA* |
+| **DevOps Hackathon**, BUET | Jan 2026 | **Top 20 Finalist** · Microservices and Kubernetes infrastructure |
+| **DevOps Hackathon**, CUET | Dec 2025 | **Top 50 Finalist** · CI/CD pipeline automation |
 
-| Platform | Handle | Problems Solved | Rating |
-|----------|--------|-----------------|--------|
-| **Codeforces** | [@RidC0der](https://codeforces.com/profile/RidC0der) | **463** | Max **1082** |
+**Team NOVA** (AgriNova, recognized for innovation, impact potential, and presentation quality): [Ridoy Baidya](https://www.linkedin.com/in/ridoy-baidya/) · [Akul Biswas](https://www.linkedin.com/in/akul-biswas-25152b345/) · [MD Sahariaj Hosen](https://www.linkedin.com/in/sahariaj/) · [Al Noman](https://www.linkedin.com/in/al-noman-85668a30a/)
+
+### Competitive Programming
+
+**595+** problems solved across platforms.
+
+| Platform | Handle | Solved | Rating / Focus |
+|---|---|---|---|
+| **Codeforces** | [@RidC0der](https://codeforces.com/profile/RidC0der) | **463** | Max rating **1082** |
 | **LeetCode** | [@RidC0der](https://leetcode.com/u/RidC0der) | **83** | C++ · MySQL · DP · Backtracking |
-| **CodeChef** | [@ridc0der](https://www.codechef.com/users/ridc0der) | **50+** | Peak **1278** (1★) |
+| **CodeChef** | [@ridc0der](https://www.codechef.com/users/ridc0der) | **50+** | Peak rating **1278** (1★) |
+
+### Certifications
+
+- **Intermediate Machine Learning**, Kaggle Learn (May 2026): missing values, categorical encoding, pipelines, cross-validation, XGBoost, data leakage prevention. [View certificate](https://www.kaggle.com/learn/certification/ridoybaidya/intermediate-machine-learning)
 
 ---
 
-##### **4. Certifications**
+## Tech Stack
 
-- **Intermediate Machine Learning** — *Kaggle Learn* (May 2026)
-  - Covers: Missing values, Categorical encoding, Pipelines, Cross-validation, XGBoost, Data leakage prevention.
-  - [View Certificate](https://www.kaggle.com/learn/certification/ridoybaidya/intermediate-machine-learning)
-
----
-
-#### **TECH STACK**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,typescript,python,react,nextjs,nodejs,express,mongodb,postgres,prisma,fastapi,tensorflow,pytorch,neo4j,linux,docker,githubactions,nginx,aws,firebase&theme=dark&perline=9" />
-</p>
+| Area | Technologies |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,js,typescript,python&theme=dark" alt="Languages" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Frontend" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" alt="Backend" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,neo4j,firebase&theme=dark" alt="Databases" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" alt="AI and ML" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=linux,docker,githubactions,nginx,aws&theme=dark" alt="DevOps and Cloud" /> |
 
 ---
 
-#### **ACTIVITY & ANALYTICS**
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rid-coder-70&theme=react-dark&hide_border=true&area=true&color=E76F51&line=E76F51&point=FBBF24" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rid-coder-70&show_icons=true&hide_border=true&title_color=E76F51&icon_color=FBBF24&text_color=E8E2D5&bg_color=1A1924" alt="GitHub stats" />
+  &nbsp;
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rid-coder-70&layout=compact&hide_border=true&title_color=E76F51&text_color=E8E2D5&bg_color=1A1924" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=rid-coder-70&theme=dark&hide_border=true&fire=E76F51&ring=E76F51&currStreakLabel=E76F51&sideLabels=E8E2D5&sideNums=E8E2D5&dates=7A7688&background=1A1924&stroke=2A2836&currStreakNum=FBBF24" />
-  &nbsp;&nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rid-coder-70&show_icons=true&hide_border=true&title_color=E76F51&icon_color=FBBF24&text_color=E8E2D5&bg_color=1A1924" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rid-coder-70&layout=compact&hide_border=true&title_color=E76F51&text_color=E8E2D5&bg_color=1A1924" />
+  <img src="https://streak-stats.demolab.com?user=rid-coder-70&theme=dark&hide_border=true&fire=E76F51&ring=E76F51&currStreakLabel=E76F51&sideLabels=E8E2D5&sideNums=E8E2D5&dates=7A7688&background=1A1924&stroke=2A2836&currStreakNum=FBBF24" alt="GitHub streak" />
 </p>
 
 ---
 
-#### **CURRENTLY LEARNING & OPPORTUNITIES**
+## Learning & Open To
 
-<div align="center">
-<table><tr><td>
-
-```diff
-# Currently Learning:
-+ Advanced Data Structures & Algorithms
-+ Backend System Design & Distributed Systems
-+ Machine Learning & AI Applications (Kaggle)
-+ DevOps & Cloud-Native Architecture
-
-# Open To Opportunities:
-! Full-Stack Development Projects
-! Open Source Contributions
-! AI / Machine Learning Projects
-! Backend & DevOps Systems
-! Hackathons & Competitive Builds
-```
-
-</td></tr></table>
-</div>
-
-<details>
-  <summary><b>VIEW CONSOLE LOGS & SECRETS</b></summary>
-  <br>
-  <code>[SYSTEM INFO] Bootstrapping developer profile... OK</code><br>
-  <code>[SYSTEM INFO] Initializing 'sketch-coral' protocol... OK</code><br>
-  <code>[NETWORK] Connecting to outer world subroutines... SUCCESS</code><br>
-  <code>[HACKATHON] Friction 2026 championship record... LOADED ✔</code><br>
-  <code>[PROJECTS] SpendGuard · DesiDiet · Bangla Coin... DEPLOYED ✔</code><br>
-  <code>[WARNING] Exceptional coding velocity detected!</code><br>
-  <br>
-  <i>"Writing code that turns coffee into automated perfection."</i>
-</details>
-
-<br>
-
-#### **TERMINAL**
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&pause=100&color=E76F51&center=true&width=650&lines=Initializing+RIDOY-BAIDYA+Systems...;Loading+Core+Modules...;Deploying+SpendGuard+%E2%9C%94;Spinning+up+DesiDiet+AI+%E2%9C%94;Syncing+Bangla+Coin+to+Polygon+%E2%9C%94;System+Online+%E2%9C%94" />
-</p>
-
-> **SYSTEM STATUS:** ONLINE
-> **CORE:** ACTIVE
-> **CURRENT MODE:** LEARN • BUILD • SCALE • WIN
+| Currently learning | Open to opportunities |
+|---|---|
+| Advanced Data Structures & Algorithms | Full-stack development projects |
+| Backend system design & distributed systems | AI / machine learning projects |
+| Machine learning & AI applications | Backend and DevOps systems |
+| DevOps & cloud-native architecture | Open source contributions and hackathons |
 
 ---
 
-#### **NETWORK**
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/ridoy-baidya">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://github.com/rid-coder-70">
-    <img src="https://img.shields.io/badge/GITHUB-1A1924?style=for-the-badge&logo=github&logoColor=E8E2D5">
-  </a>
-  <a href="https://facebook.com/ridoy.baiday.5">
-    <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
-  </a>
-  <a href="mailto:ridoybaidya2@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-1A1924?style=for-the-badge&logo=gmail&logoColor=E76F51">
-  </a>
-  <a href="https://www.kaggle.com/ridoybaidya">
-    <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
-  </a>
-  <a href="https://codeforces.com/profile/RidC0der">
-    <img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white">
-  </a>
-  <a href="https://leetcode.com/u/RidC0der/">
-    <img src="https://img.shields.io/badge/LEETCODE-FBBF24?style=for-the-badge&logo=leetcode&logoColor=1A1924">
-  </a>
+  <i>"Code is my logic. Intelligence is my architecture. Impact is my goal."</i>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rid-coder-70&label=Profile+Views&color=E76F51&labelColor=1A1924&style=for-the-badge" />
-</p>
-
-<div align="center">
-  <h3><strong>"Code is my logic. Intelligence is my architecture. Impact is my goal."</strong></h3>
-</div>
