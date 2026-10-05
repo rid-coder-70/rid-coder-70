@@ -32,7 +32,7 @@
 
 > **Computer Science & Engineering Undergraduate** at **Shahjalal University of Science and Technology (SUST)**
 >
-> **Passionate about:** Software Engineering · Full-Stack Development  · Artificial Intelligence & Machine Learning
+> **Passionate about:** Software Engineering · Full-Stack Development · Artificial Intelligence & Machine Learning
 >
 > Hackathon Champion and technology enthusiast with a strong interest in **problem solving, scalable systems, and clean architecture**. I build production-grade software — from Web3 fraud-prevention platforms to AI-powered nutritional ecosystems and personal finance SaaS products.
 
@@ -47,7 +47,6 @@
 | 🏆 **Friction Hackathon 2026** — Noverse Inc. | Apr 2026 | **Champion (1st Place)** | **50K BDT Prize** — Team *SUST SONGLAP* |
 | 🎯 **DevOps Hackathon** — BUET | Jan 2026 | **Top 20 Finalist** | Microservices + Kubernetes infra |
 | 🎯 **DevOps Hackathon** — CUET | Dec 2025 | **Top 50 Finalist** | CI/CD pipeline automation |
-
 
 ---
 
@@ -75,6 +74,7 @@
 - **Bangla Go** *(Geo / Interactive Maps)*
   - Renders **500+ cultural points of interest** at a solid **60fps** using Mapbox GL JS marker clustering.
   - Stack: `React` · `Node.js` · `Mapbox GL JS` · `Tailwind CSS`
+
 ---
 
 ##### **3. Algorithmic Mastery & Telemetry**
@@ -84,7 +84,7 @@ Currently holding **595+ verified algorithmic solutions** across competitive pro
 | Platform | Handle | Problems Solved | Rating |
 |----------|--------|-----------------|--------|
 | **Codeforces** | [@RidC0der](https://codeforces.com/profile/RidC0der) | **463** | Max **1082** |
-| **LeetCode** | [@RidC0der](https://leetcode.com/u/RidC0der) | **83** | C++ · MySQL . DP . Backtracking |
+| **LeetCode** | [@RidC0der](https://leetcode.com/u/RidC0der) | **83** | C++ · MySQL · DP · Backtracking |
 | **CodeChef** | [@ridc0der](https://www.codechef.com/users/ridc0der) | **50+** | Peak **1278** (1★) |
 
 ---
@@ -112,7 +112,7 @@ Currently holding **595+ verified algorithmic solutions** across competitive pro
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=rid-coder-70&theme=dark&hide_border=true&fire=E76F51&ring=E76F51&currStreakLabel=E76F51&sideLabels=E8E2D5&sideNums=E8E2D5&dates=7A7688&background=1A1924&stroke=2A2836&currStreakNum=FBBF24" />
+  <img height="170" src="https://streak-stats.demolab.com?user=rid-coder-70&theme=dark&hide_border=true&fire=E76F51&ring=E76F51&currStreakLabel=E76F51&sideLabels=E8E2D5&sideNums=E8E2D5&dates=7A7688&background=1A1924&stroke=2A2836&currStreakNum=FBBF24" />
   &nbsp;&nbsp;
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=rid-coder-70&show_icons=true&hide_border=true&title_color=E76F51&icon_color=FBBF24&text_color=E8E2D5&bg_color=1A1924" />
 </p>
@@ -147,7 +147,7 @@ Currently holding **595+ verified algorithmic solutions** across competitive pro
 </div>
 
 <details>
-  <summary><b> VIEW CONSOLE LOGS & SECRETS</b></summary>
+  <summary><b>VIEW CONSOLE LOGS & SECRETS</b></summary>
   <br>
   <code>[SYSTEM INFO] Bootstrapping developer profile... OK</code><br>
   <code>[SYSTEM INFO] Initializing 'sketch-coral' protocol... OK</code><br>
@@ -164,7 +164,7 @@ Currently holding **595+ verified algorithmic solutions** across competitive pro
 #### **TERMINAL**
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&pause=100&color=E76F51&center=true&width=650&lines=Initializing+RIDOY-BAIDYA+Systems...;Loading+Core+Modules...;Deploying+SpendGuard+%E2%9C%94;Spinning+up+DesiDiet+AI+%E2%9C%94;Syncing+Bangla+Coin+to+Polygon+%E2%9C%94;System+Online+%E2%9C%94" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&pause=100&color=E76F51&center=true&width=650&lines=Initializing+RIDOY-BAIDYA+Systems...;Loading+Core+Modules...;Deploying+SpendGuard+%E2%9C%94;Spinning+up+DesiDiet+AI+%E2%9C%94;Syncing+Bangla+Coin+to+Polygon+%E2%9C%94;System+Online+%E2%9C%94" />
 </p>
 
 > **SYSTEM STATUS:** ONLINE
