@@ -1,5 +1,5 @@
 
-# Ridoy Baidya
+# <p align="center"> Ridoy Baidya </p>
 
 <p align="center">
   <strong>Full-Stack Developer · Backend Engineer · AI Engineer</strong><br/>
