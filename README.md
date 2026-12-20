@@ -1,8 +1,9 @@
-<h1 align="center">Ridoy Baidya</h1>
+
+# Ridoy Baidya
 
 <p align="center">
-  <b>Full-Stack Developer &nbsp;·&nbsp; AI Enthusiast &nbsp;</b><br>
-  <i>Turning ideas into software and challenges into opportunities.</i>
+  <strong>Full-Stack Developer · Backend Engineer · AI Engineer</strong><br/>
+  <em>Building scalable software, intelligent applications, and impactful digital solutions.</em>
 </p>
 
 <p align="center">
@@ -15,96 +16,106 @@
 
 ---
 
-## About
+## About Me
 
-Computer Science & Engineering undergraduate at **Shahjalal University of Science and Technology (SUST)** · 
+I'm a Computer Science and Engineering undergraduate at **Shahjalal University of Science and Technology (SUST), Bangladesh**, focused on Full-Stack Software Development & AI Engineer, with a growing interest in backend engineering, system design, MCP, RAG and scalable applications.
+- **Education:** B.Sc. in Computer Science & Engineering, SUST
+- **Academic Performance:** CGPA 3.38 / 4.00 (through 5th Semester)
+- **Primary Interests:** Backend Engineering, Full-Stack Development, AI Engineering, and System Design.
+- **Engineering Focus:** RESTful APIs, database design, scalable architectures, and production-oriented application development.
 
-**CGPA** : **3.38 / 4.00 (Upto 5th Semester)**.
+I enjoy translating complex problems into practical software solutions, exploring system architecture, and continuously improving my engineering skills through hands-on projects, research, and competitive programming.
 
-I build software that works — and I care about why it works.I’m a Computer Science and Engineering (CSE) student with hands-on experience building full-stack web applications, REST APIs, and data-driven tools. I’m passionate about writing clean, maintainable code and understanding how real-world systems scale in production. What I’ve built: **I’ve developed multiple full-stack projects, ranging from interactive web platforms to backend-heavy API systems and data-driven applications, with a strong focus on usability, performance, and scalability**. 
-I’m currently seeking software engineering internships or entry level opportunities where I can contribute from day one and grow alongside a strong engineering team.
-
-**Current focus:** Advanced DSA · Backend system design
-
----
+**Currently focusing on:** Advanced DSA, Backend Engineering, Distributed Systems, AI/ML, and Cloud Infrastructure.
 
 ## Featured Projects
 
-| Project | Overview | Impact | Stack |
+| Project | Description | Key Highlights | Technology |
 |---|---|---|---|
-| **Bangla Coin**<br><sub>Friction Hackathon Champion</sub> | Friction-first blockchain platform that fights scam transactions with a **Risk Engine** applying dynamic withdrawal delays. | Cut validator gas costs by **65%** and scam transactions by **40%** on Polygon Edge. | `React` `Node.js` `Hardhat` `Solidity` `Polygon Edge` |
-| **SpendGuard**<br><sub>Personal finance SaaS</sub> | Subscription detection engine with automated weekly and monthly email reporting. | **95%+** detection accuracy. CSV import of 1,000+ transactions cut from **15s to 2s**. | `Next.js` `Node.js` `PostgreSQL` `TypeScript` `Express` `Recharts` `JWT` |
-| **DesiDiet AI**<br><sub>GraphRAG nutrition advisor</sub> | Localized knowledge-graph meal advisor linking **370+ Bangladeshi foods** in a Neo4j graph database, with real-time streaming chat via FastAPI SSE. | Context-aware, culturally relevant meal recommendations. | `React` `TypeScript` `FastAPI` `Python` `Neo4j` `Prisma` |
-| **Healthbed AI**<br><sub>ML healthcare</sub> | Healthcare ML application serving quantized TensorFlow models. | Inference latency reduced from **1.2s to 150ms** (8× faster). | `Python` `TensorFlow` `React` `FastAPI` |
-| **Bangla Go**<br><sub>Interactive maps</sub> | Interactive map of **500+ cultural points of interest** using Mapbox GL JS marker clustering. | Smooth **60fps** rendering at full dataset size. | `React` `Node.js` `Mapbox GL JS` `Tailwind CSS` |
+| **Bangla Coin** | Blockchain-based platform designed to mitigate fraudulent transactions through a risk assessment engine and dynamic withdrawal delays. | Hackathon-winning project; reported 65% reduction in validator gas costs and 40% fewer scam transactions in project testing. | React, Node.js, Solidity, Hardhat, Polygon Edge |
+| **SpendGuard** | Personal finance SaaS for expense tracking, subscription detection, and automated financial reporting. | 95%+ subscription detection accuracy; optimized CSV processing from 15s to 2s for 1,000+ transactions. | Next.js, TypeScript, Express, PostgreSQL, JWT |
+| **DesiDiet AI** | GraphRAG-powered nutrition assistant providing culturally relevant dietary recommendations using Bangladeshi food knowledge. | Knowledge graph containing 370+ local food items; real-time streaming responses. | React, TypeScript, FastAPI, Python, Neo4j |
+| **HealthBed AI** | Machine learning-powered healthcare application integrating optimized TensorFlow models. | Reduced model inference latency from 1.2s to 150ms through model optimization. | Python, TensorFlow, React, FastAPI |
+| **Bangla Go** | Interactive mapping platform showcasing cultural and geographical points of interest across Bangladesh. | 500+ points of interest with marker clustering and optimized map rendering. | React, Node.js, Mapbox GL JS, Tailwind CSS |
 
 ---
 
-## Achievements
+## Achievements & Recognition
 
-| Event | Date | Result |
+| Competition / Event | Year | Achievement |
 |---|---|---|
-| **Friction Hackathon 2026**, Noverse Inc. | Apr 2026 | **Champion (1st Place)** · 50K BDT prize · Team *SUST SONGLAP* |
-| **Innovation World Cup 2026**, International Round (Indonesia) | 2026 | **Finalist** · Selected to represent Bangladesh with **AgriNova** · Team *NOVA* |
-| **DevOps Hackathon**, BUET | Jan 2026 | **Top 20 Finalist** · Microservices and Kubernetes infrastructure |
-| **DevOps Hackathon**, CUET | Dec 2025 | **Top 50 Finalist** · CI/CD pipeline automation |
-
-**Team NOVA** (AgriNova, recognized for innovation, impact potential, and presentation quality): [Ridoy Baidya](https://www.linkedin.com/in/ridoy-baidya/) · [Akul Biswas](https://www.linkedin.com/in/akul-biswas-25152b345/) · [MD Sahariaj Hosen](https://www.linkedin.com/in/sahariaj/) · [Al Noman](https://www.linkedin.com/in/al-noman-85668a30a/)
+| **Friction Hackathon 2026 – Noverse Inc.** | 2026 |  Champion (1st Place) · 50,000 BDT Prize |
+| **Innovation World Cup 2026 – International Round** | 2026 | Finalist · Selected to represent Bangladesh with AgriNova |
+| **BUET DevOps Hackathon** | 2026 | Top 20 Finalist |
+| **CUET CSE Fest – Micro-Ops DevOps Hackathon** | 2025 | Top 50 Finalist |
 
 ### Competitive Programming
 
-**595+** problems solved across platforms.
+Solved **595+ problems** across competitive programming platforms, strengthening problem-solving, algorithmic thinking, and data structure fundamentals.
 
-| Platform | Handle | Solved | Rating / Focus |
-|---|---|---|---|
-| **Codeforces** | [@RidC0der](https://codeforces.com/profile/RidC0der) | **463** | Max rating **1082** |
-| **LeetCode** | [@RidC0der](https://leetcode.com/u/RidC0der) | **83** | C++ · MySQL · DP · Backtracking |
-| **CodeChef** | [@ridc0der](https://www.codechef.com/users/ridc0der) | **50+** | Peak rating **1278** (1★) |
+| Platform | Profile | Problems Solved | Rating |
+|---|---|---:|---:|
+| Codeforces | [RidC0der](https://codeforces.com/profile/RidC0der) | 463 | 1082 |
+| LeetCode | [RidC0der](https://leetcode.com/u/RidC0der/) | 83 | — |
+| CodeChef | [ridc0der](https://www.codechef.com/users/ridc0der) | 50+ | 1278 |
 
 ### Certifications
 
-- **Intermediate Machine Learning**, Kaggle Learn (May 2026): missing values, categorical encoding, pipelines, cross-validation, XGBoost, data leakage prevention. [View certificate](https://www.kaggle.com/learn/certification/ridoybaidya/intermediate-machine-learning)
+- **Intermediate Machine Learning – Kaggle Learn (May 2026)**  
+  Topics: Missing value imputation, categorical encoding, pipelines, cross-validation, XGBoost, and data leakage prevention.  
+  [View Certificate](https://www.kaggle.com/learn/certification/ridoybaidya/intermediate-machine-learning)
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,js,typescript,python&theme=dark" alt="Languages" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Frontend" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" alt="Backend" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,neo4j,firebase&theme=dark" alt="Databases" /> |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" alt="AI and ML" /> |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=linux,docker,githubactions,nginx,aws&theme=dark" alt="DevOps and Cloud" /> |
+| **Programming Languages** | C, C++, Java, JavaScript, TypeScript, Python |
+| **Frontend Development** | React.js, Next.js, Tailwind CSS |
+| **Backend Development** | Node.js, Express.js, FastAPI, REST APIs |
+| **Databases & ORM** | PostgreSQL, MongoDB |
+| **AI / Machine Learning** | MCP, RAG |
+| **DevOps & Infrastructure** | Linux, Docker, GitHub Actions |
+| **Tools & Platforms** | Git, GitHub, Postman, VS Code |
 
 ---
 
-## GitHub Activity
+## GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rid-coder-70&show_icons=true&hide_border=true&title_color=E76F51&icon_color=FBBF24&text_color=E8E2D5&bg_color=1A1924" alt="GitHub stats" />
-  &nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rid-coder-70&layout=compact&hide_border=true&title_color=E76F51&text_color=E8E2D5&bg_color=1A1924" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rid-coder-70&show_icons=true&hide_border=true&title_color=E76F51&icon_color=FBBF24&text_color=E8E2D5&bg_color=1A1924" alt="GitHub Statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rid-coder-70&layout=compact&hide_border=true&title_color=E76F51&text_color=E8E2D5&bg_color=1A1924" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rid-coder-70&theme=dark&hide_border=true&fire=E76F51&ring=E76F51&currStreakLabel=E76F51&sideLabels=E8E2D5&sideNums=E8E2D5&dates=7A7688&background=1A1924&stroke=2A2836&currStreakNum=FBBF24" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=rid-coder-70&theme=dark&hide_border=true&fire=E76F51&ring=E76F51&currStreakLabel=E76F51&sideLabels=E8E2D5&sideNums=E8E2D5&dates=7A7688&background=1A1924&stroke=2A2836&currStreakNum=FBBF24" alt="GitHub Contribution Streak" />
 </p>
 
 ---
 
-## Learning & Open To
+## Current Learning & Professional Interests
 
-| Currently learning | Open to opportunities |
-|---|---|
-| Advanced Data Structures & Algorithms | Full-stack development projects |
-| Backend system design & distributed systems | AI / machine learning projects |
-| Machine learning & AI applications | Backend and DevOps systems |
-| DevOps & cloud-native architecture | Open source contributions and hackathons |
+- **Backend Engineering:** Advanced Node.js, PostgreSQL, API architecture, and performance optimization.
+- **System Design:** High-level design, distributed systems, and scalability.
+- **AI Engineering:** Machine learning, LLM applications, MCP Servers and Retrieval-Augmented Generation.
+- **Cloud & DevOps:** Docker, CI/CD.
+
+## Open to Opportunities
+
+Interested in software engineering entry-level engineering positions, collaborative development projects, AI engineering opportunities, and open-source contributions.
+
+I enjoy working with engineering teams, solving real world problems, and building software that creates measurable value.
 
 ---
 
 <p align="center">
-  <i>"Code is my logic. Intelligence is my architecture. Impact is my goal."</i>
+  <strong>Let's build something meaningful.</strong><br/>
+  <a href="mailto:ridoybaidya2@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/ridoy-baidya">LinkedIn</a> ·
+  <a href="https://github.com/rid-coder-70">GitHub</a>
+</p>
+
+<p align="center">
+  <sub>Building with curiosity. Engineering with purpose. Growing through innovation.</sub>
 </p>
